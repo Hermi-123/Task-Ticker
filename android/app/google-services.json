@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "1068420641364",
+    "project_id": "taskticker-ad13c",
+    "storage_bucket": "taskticker-ad13c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068420641364:android:46706cd50c93c9e4a473c1",
+        "android_client_info": {
+          "package_name": "com.example.task_ticker"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1068420641364-usd208m5tg0t20m13fntt2lq0i4g0bht.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjkb3Tnq1G98yZ3NZ3xtnMpvon3q-bRX8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1068420641364-usd208m5tg0t20m13fntt2lq0i4g0bht.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1068420641364:android:ce3cc5945b8fd98aa473c1",
+        "android_client_info": {
+          "package_name": "com.example.task_ticker_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1068420641364-usd208m5tg0t20m13fntt2lq0i4g0bht.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBjkb3Tnq1G98yZ3NZ3xtnMpvon3q-bRX8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1068420641364-usd208m5tg0t20m13fntt2lq0i4g0bht.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
